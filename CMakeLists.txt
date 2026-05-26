@@ -47,6 +47,18 @@ install(DIRECTORY
   DESTINATION share/${PROJECT_NAME}/
 )
 
+install(PROGRAMS
+  scripts/scout_node.py
+  scripts/worker_node.py
+  DESTINATION lib/${PROJECT_NAME}
+)
+
+# Install the launch directory files
+install(DIRECTORY
+  launch
+  DESTINATION share/${PROJECT_NAME}/
+)
+
 # install package.xml, register the package with the ament index,
 # and install config/target files for CMake so that it can be found by other packages using find_package
 ament_package()
